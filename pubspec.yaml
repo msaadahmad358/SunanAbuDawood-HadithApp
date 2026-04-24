@@ -1,0 +1,39 @@
+name: hadith
+description: Hadith Collection App - Sunan AbuDawood
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  device_preview: ^1.3.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/json/
+    - assets/images/
+  
+  
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/hadith_icon.png"
+  min_sdk_android: 21
+  
+  adaptive_icon_foreground: "assets/images/hadith_icon.png"
